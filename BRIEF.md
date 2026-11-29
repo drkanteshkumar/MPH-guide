@@ -36,7 +36,7 @@ Show the Instagram video links as buttons.
 - Must look good on phones. Most visitors will come from Instagram.
 - Tables must scroll sideways on small screens instead of breaking the layout.
 - Checklist items in the Funding page can be plain bullets with a ☐ symbol (no interactive checkboxes needed).
-- Footer on every page: "© Kantesh Kumar · Information checked October 2026. Always confirm details on official school websites." plus a link to my Instagram and my academic site (drkanteshkumar.github.io).
+- Footer on every page: "© Kantesh Kumar · Information checked November 2026. Always confirm details on official school websites." plus a link to my Instagram and my academic site (drkanteshkumar.github.io).
 - Add a page title and meta description for each page, plus an Open Graph title, description and image so links shared on WhatsApp and Instagram show a nice preview.
 
 ## Publishing
